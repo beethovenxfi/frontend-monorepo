@@ -18,7 +18,7 @@
     "@typescript-eslint/eslint-plugin": "8.73.0",
     "@typescript-eslint/parser": "8.73.0",
     "eslint": "10.15.0",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.1.9",
     "eslint-plugin-only-warn": "1.2.1",
     "eslint-plugin-perfectionist": "5.14.0",
     "eslint-plugin-turbo": "2.11.13",
