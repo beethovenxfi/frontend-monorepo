@@ -33,7 +33,7 @@
     "@chakra-ui/theme-tools": "2.2.6",
     "@coinbase/wallet-sdk": "4.4.0",
     "@dicebear/core": "11.0.0",
-    "@dicebear/styles": "10.6.0",
+    "@dicebear/styles": "11.0.0",
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
     "@hookform/resolvers": "7.0.12",
