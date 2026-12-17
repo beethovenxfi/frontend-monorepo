@@ -547,8 +547,8 @@ importers:
         specifier: 17.1.0
         version: 17.1.0
       graphql-tag:
-        specifier: 2.12.7
-        version: 2.12.7(graphql@17.1.0)
+        specifier: 2.13.0
+        version: 2.13.0(graphql@17.1.0)
       lodash:
         specifier: 4.18.1
         version: 4.18.1
@@ -5880,12 +5880,6 @@ packages:
       cosmiconfig-toml-loader:
         optional: true
 
-  graphql-tag@2.12.7:
-    resolution: {integrity: sha512-xnE/NFzy+0eIesvAsREJZ284zTl/wYuBAvpsFSDhRGRdRHdnE90M21Q3xAWyYInb0J756c6x0pIQ62+vtvOs1Q==}
-    engines: {node: '>=10'}
-    peerDependencies:
-      graphql: ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
-
   graphql-tag@2.13.0:
     resolution: {integrity: sha512-8M0RhYj4TYS3K5e1TfplDa5x4MEHf0/RbXYfG/Y9ltWtaMr6OxFaaAZoEV8sdUadaQMkV9ACEmmLSnxTA8DAPw==}
     engines: {node: '>=10'}
@@ -9751,7 +9745,7 @@ snapshots:
       change-case-all: 2.2.0
       dependency-graph: 1.0.0
       graphql: 17.1.0
-      graphql-tag: 2.12.7(graphql@17.1.0)
+      graphql-tag: 2.13.0(graphql@17.1.0)
       parse-filepath: 1.0.2
       tslib: 2.9.1
 
@@ -14786,11 +14780,6 @@ snapshots:
       - crossws
       - typescript
       - utf-8-validate
-
-  graphql-tag@2.12.7(graphql@17.1.0):
-    dependencies:
-      graphql: 17.1.0
-      tslib: 2.9.1
 
   graphql-tag@2.13.0(graphql@17.1.0):
     dependencies:
