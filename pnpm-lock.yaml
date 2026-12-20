@@ -433,8 +433,8 @@ importers:
         specifier: 5.14.0
         version: 5.14.0(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       eslint-plugin-turbo:
-        specifier: 2.11.16
-        version: 2.11.16(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(turbo@2.11.17)
+        specifier: 2.11.17
+        version: 2.11.17(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(turbo@2.11.17)
       globals:
         specifier: 17.15.0
         version: 17.15.0
@@ -5561,8 +5561,8 @@ packages:
       eslint:
         optional: true
 
-  eslint-plugin-turbo@2.11.16:
-    resolution: {integrity: sha512-VQli+fRveg27JTcP9ubFNHOg+iQsLXGEiSw3YVf/wA5PFlAR+Num/wGvuc5+4OEUZXI/rAaEo8BCjkEH+gP4YA==}
+  eslint-plugin-turbo@2.11.17:
+    resolution: {integrity: sha512-3KBEdMcDRiv73imnoSkpXmy0Z0icrdFi0cF5WgGUiItEkoiQcYlnVWLdfwdxYxtHRRblZ07zv7PihWwPIGKiwA==}
     peerDependencies:
       eslint: '>6.6.0'
       turbo: '>2.0.0'
@@ -14395,7 +14395,7 @@ snapshots:
       - '@typescript/native'
       - supports-color
 
-  eslint-plugin-turbo@2.11.16(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(turbo@2.11.17):
+  eslint-plugin-turbo@2.11.17(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(turbo@2.11.17):
     dependencies:
       dotenv: 16.0.3
       turbo: 2.11.17
