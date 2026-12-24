@@ -88,7 +88,7 @@
     "@graphql-codegen/client-preset": "7.0.1",
     "@graphql-codegen/schema-ast": "7.0.0",
     "@graphql-codegen/typescript-document-nodes": "7.0.0",
-    "@graphql-typed-document-node/core": "3.2.0",
+    "@graphql-typed-document-node/core": "3.3.0",
     "@parcel/watcher": "2.6.0",
     "@repo/eslint-config": "workspace:*",
     "@repo/prettier-config": "workspace:*",
