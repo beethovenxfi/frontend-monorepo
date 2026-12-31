@@ -490,8 +490,8 @@ importers:
         specifier: 11.14.1
         version: 11.14.1(@emotion/react@11.14.0(@types/react@19.3.4)(react@19.3.1)(supports-color@11.0.0))(@types/react@19.3.4)(react@19.3.1)(supports-color@11.0.0)
       '@hookform/resolvers':
-        specifier: 7.0.34
-        version: 7.0.34(@standard-schema/spec@1.1.0)(ajv@8.21.0)(joi@18.3.2)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@3.25.76)
+        specifier: 7.0.36
+        version: 7.0.36(@standard-schema/spec@1.1.0)(ajv@8.21.0)(joi@18.3.2)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@3.25.76)
       '@metamask/connect-evm':
         specifier: 2.1.1
         version: 2.1.1(supports-color@11.0.0)
@@ -2051,8 +2051,8 @@ packages:
   '@hapi/topo@6.0.2':
     resolution: {integrity: sha512-KR3rD5inZbGMrHmgPxsJ9dbi6zEK+C3ZwUwTa+eMwWLz7oijWUTWD2pMSNNYJAU6Qq+65NkxXjqHr/7LM2Xkqg==}
 
-  '@hookform/resolvers@7.0.34':
-    resolution: {integrity: sha512-Tuf8AIrc51U1FfxEaF2gtiIYHvZiYA3PM1sjixDqxfs2zCOIvjPLtKKuWBwAvif5NaJsrKjctI0JEwn2XeN08g==}
+  '@hookform/resolvers@7.0.36':
+    resolution: {integrity: sha512-pxVFHFneEeFDUxwtQ564JAk0yqB0y5y1RmNX7EMW6f8gqriGd48lO7nsk1IyDWGSCqA23ZAs2KiS9QJs190J1g==}
     peerDependencies:
       '@standard-schema/spec': ^1.0.0
       '@vinejs/vine': ^2.0.0 || ^3.0.0 || ^4.0.0
@@ -9994,7 +9994,7 @@ snapshots:
     dependencies:
       '@hapi/hoek': 11.0.8
 
-  '@hookform/resolvers@7.0.34(@standard-schema/spec@1.1.0)(ajv@8.21.0)(joi@18.3.2)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@3.25.76)':
+  '@hookform/resolvers@7.0.36(@standard-schema/spec@1.1.0)(ajv@8.21.0)(joi@18.3.2)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@3.25.76)':
     dependencies:
       '@standard-schema/utils': 0.3.0
       react-hook-form: 7.94.0(@types/react@19.3.4)(react@19.3.1)
