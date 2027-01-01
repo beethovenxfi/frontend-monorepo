@@ -84,7 +84,7 @@
     "@apollo/client-integration-nextjs": "0.14.5",
     "@chakra-ui/cli": "2.5.8",
     "@chakra-ui/styled-system": "2.12.0",
-    "@graphql-codegen/cli": "8.0.0",
+    "@graphql-codegen/cli": "8.0.1",
     "@graphql-codegen/client-preset": "7.0.1",
     "@graphql-codegen/schema-ast": "7.0.0",
     "@graphql-codegen/typescript-document-nodes": "7.0.0",
